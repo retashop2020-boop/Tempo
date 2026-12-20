@@ -1,0 +1,45 @@
+{
+  "schema_version": 4,
+  "exported_at": "2026-12-20T18:36:35.412Z",
+  "conversation_count": 1,
+  "embedded_markdown": false,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-12-20T18:36:25.109Z"
+    },
+    "conversation_api": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-12-20T18:36:35.412Z"
+    }
+  },
+  "files": [
+    {
+      "path": "2026-11-11_sans-titre.md",
+      "size": 552350,
+      "sha256": "1c6fe21a8f14e95e534c9db0ddda0f9757aaaee13be9dda3cd97477ca9de54c6"
+    },
+    {
+      "path": "2026-11-11_sans-titre.html",
+      "size": 648736,
+      "sha256": "38d1464f6a4394d819540d5b051259fc76cdddf9e38062a75d7a498315b7cf63"
+    },
+    {
+      "path": "2026-11-11_sans-titre.json",
+      "size": 4887549,
+      "sha256": "19eb8db41a6197fcf45d8bd076e89f6d13cc02e689ed3f3105e368adac3785e8"
+    },
+    {
+      "path": "2026-11-11_sans-titre.metadata.json",
+      "size": 813,
+      "sha256": "c7cc3bdbd5b23504d49ff496d44c2b79b094130b49cfb46b4630ef31960aa65e"
+    },
+    {
+      "path": "_capabilities.json",
+      "size": 236,
+      "sha256": "e03b344aef90bdcf4470640c4a78c4397c94a678e6b95771153d5ac29ce02edd"
+    }
+  ]
+}
